@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عمار وأخرون | جمالك يبدأ من الطبيعة</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --green-dark:#0f2e23;
+  --green:#1f4d3a;
+  --green-light:#2f6b52;
+  --beige:#f4efe6;
+  --gold:#d4af37;
+  --gold-soft:#c59a2d;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Cairo', sans-serif;
+}
+
+body{
+  background:var(--beige);
+  color:#222;
+  overflow-x:hidden;
+}
+
+/* NAVBAR */
+nav{
+  position:fixed;
+  width:100%;
+  top:0;
+  background:rgba(15,46,35,0.9);
+  padding:18px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:1000;
+  backdrop-filter:blur(8px);
+}
+
+nav h2{
+  color:var(--gold);
+  font-weight:800;
+  letter-spacing:1px;
+}
+
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:25px;
+}
+
+nav ul li a{
+  color:#fff;
+  text-decoration:none;
+  font-weight:500;
+  transition:.3s;
+}
+
+nav ul li a:hover{
+  color:var(--gold);
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  background:url('store3d.jpg') center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+}
+
+.hero::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:linear-gradient(to bottom, rgba(0,0,0,.4), rgba(15,46,35,.85));
+}
+
+.hero-content{
+  position:relative;
+  text-align:center;
+  color:#fff;
+  z-index:2;
+  max-width:700px;
+}
+
+.hero-content h1{
+  font-size:65px;
+  color:var(--gold);
+  margin-bottom:20px;
+  animation:fadeUp 1.5s ease;
+}
+
+.hero-content p{
+  font-size:22px;
+  margin-bottom:35px;
+  line-height:1.6;
+  animation:fadeUp 2s ease;
+}
+
+.hero-btn{
+  background:var(--gold);
+  color:var(--green-dark);
+  padding:15px 40px;
+  border-radius:50px;
+  text-decoration:none;
+  font-weight:700;
+  transition:.3s;
+}
+
+.hero-btn:hover{
+  background:var(--gold-soft);
+}
+
+/* SECTION TITLE */
+.section{
+  padding:100px 8%;
+  text-align:center;
+}
+
+.section h2{
+  font-size:40px;
+  margin-bottom:15px;
+  color:var(--green-dark);
+}
+
+.section p{
+  color:#555;
+  margin-bottom:50px;
+}
+
+/* PRODUCTS */
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:40px;
+}
+
+.card{
+  background:#fff;
+  border-radius:20px;
+  padding:25px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.08);
+  transition:.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+.card img{
+  width:100%;
+  border-radius:15px;
+  margin-bottom:20px;
+}
+
+.card h3{
+  color:var(--green-dark);
+  margin-bottom:10px;
+}
+
+.card p{
+  color:#666;
+  margin-bottom:15px;
+}
+
+.price{
+  font-weight:800;
+  color:var(--gold);
+  margin-bottom:15px;
+}
+
+.buy-btn{
+  display:inline-block;
+  padding:10px 25px;
+  border-radius:30px;
+  background:var(--green-dark);
+  color:#fff;
+  text-decoration:none;
+  transition:.3s;
+}
+
+.buy-btn:hover{
+  background:var(--green-light);
+}
+
+/* FEATURES */
+.features{
+  background:var(--green-dark);
+  color:#fff;
+  padding:80px 8%;
+}
+
+.features-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:40px;
+  text-align:center;
+}
+
+.feature h4{
+  color:var(--gold);
+  margin-bottom:10px;
+}
+
+/* TESTIMONIALS */
+.testimonials{
+  padding:100px 8%;
+  background:#fff;
+}
+
+.testimonial{
+  background:var(--beige);
+  padding:25px;
+  border-radius:15px;
+  margin-bottom:20px;
+}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--green-dark),var(--green));
+  color:#fff;
+  padding:80px 8%;
+  text-align:center;
+}
+
+.cta h2{
+  color:var(--gold);
+  margin-bottom:20px;
+}
+
+/* FOOTER */
+footer{
+  background:#111;
+  color:#aaa;
+  text-align:center;
+  padding:25px;
+}
+
+/* ANIMATION */
+@keyframes fadeUp{
+  from{opacity:0; transform:translateY(30px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+  <h2>عمار وأخرون</h2>
+  <ul>
+    <li><a href="#">الرئيسية</a></li>
+    <li><a href="#products">المنتجات</a></li>
+    <li><a href="#about">عن المتجر</a></li>
+    <li><a href="#contact">تواصل</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>عمار وأخرون</h1>
+    <p>جمالك يبدأ من الطبيعة — سدر طبيعي، حناء أصلية، ومشاط فاخر بأجود المعايير.</p>
+    <a href="#products" class="hero-btn">تسوق الآن</a>
+  </div>
+</section>
+
+<section class="section" id="products">
+  <h2>منتجاتنا المميزة</h2>
+  <p>مختارة بعناية لتمنحك جمالًا طبيعيًا فاخرًا</p>
+
+  <div class="products">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950" alt="">
+      <h3>سدر مطحون فاخر</h3>
+      <p>تنظيف طبيعي للشعر ومنحه كثافة ولمعان.</p>
+      <div class="price">39 ريال</div>
+      <a href="#" class="buy-btn">أضف للسلة</a>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1590080877777-7f3e9e0bca59" alt="">
+      <h3>حناء طبيعية أصلية</h3>
+      <p>لون غني وثبات طويل مع عناية فائقة.</p>
+      <div class="price">39 ريال</div>
+      <a href="#" class="buy-btn">أضف للسلة</a>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5" alt="">
+      <h3>مشاط أحمر مطحون</h3>
+      <p>خلطة تراثية مغذية للشعر بلمسة أنثوية.</p>
+      <div class="price">39 ريال</div>
+      <a href="#" class="buy-btn">أضف للسلة</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="features">
+  <div class="features-grid">
+    <div class="feature">
+      <h4>100% طبيعي</h4>
+      <p>مكونات مختارة بعناية من مصادر موثوقة.</p>
+    </div>
+    <div class="feature">
+      <h4>توصيل سريع</h4>
+      <p>نوصل لك أينما كنت داخل المملكة.</p>
+    </div>
+    <div class="feature">
+      <h4>ضمان الجودة</h4>
+      <p>رضاك أولويتنا الأولى دائمًا.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>دلّلي نفسك بجمال طبيعي فاخر</h2>
+  <p>اكتشفي الفرق من أول استخدام</p>
+  <br>
+  <a href="#" class="hero-btn">ابدئي الآن</a>
+</section>
+
+<footer>
+  © 2026 عمار وأخرون — جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
